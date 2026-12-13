@@ -1,5 +1,16 @@
 # GTOSolve Bench — changelog
 
+## 2026-12-13 — GPT-6.3 Astra
+
+- Added ASTRA63-001 on RTX 5060 Ti.
+- Recorded all eight exploitability timing results.
+- Completed 24 administrator frozen-binary replay tests.
+- Confirmed matching strategy hashes at every threshold.
+- Recorded development duration, quota and estimated cost.
+- Documented source-build reproducibility caveat.
+- Preserved original benchmark definitions and v0.1 tag.
+
+
 ## v0.1 — December 2026
 
 Initial release: two canonical games, six AI entrants, three open-source solver baselines and external commercial references. Includes solve-time checkpoints, resource usage, convergence and export measurements, numerical validation, development costs, observed agent runtimes, specifications and methodology.

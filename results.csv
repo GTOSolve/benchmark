@@ -503,3 +503,32 @@ development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,estimated_api_equivalent_cos
 development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,observed_agent_elapsed_time,3017,s,observed_session_span,Voluntary completion; exit code 0.
 development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,completed_model_calls,156,calls,recorded,Agent-submitted; provisional.
 development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,failed_model_calls,0,calls,recorded,Agent-submitted; provisional.
+controlled_timing,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_1.0_pct,7.3806291,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+controlled_timing,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.5_pct,9.1998322,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+controlled_timing,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.3_pct,11.488985,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+controlled_timing,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.1_pct,20.5979471,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+resource_usage,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_host_rss,0.18671035766601562,GiB,recorded,Maximum across three 0.1% replay runs.
+resource_usage,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_device_vram,10.595703125,GiB,recorded,Maximum across three 0.1% replay runs.
+convergence_export,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,iterations_to_0.1_pct,180,iterations,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+convergence_export,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,strategy_export_size,505934462,bytes,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+representative_verification,SB001,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.099695252272,percent,export_recheck,Entrant CPU verifier reproduced in administrator replay.
+controlled_timing,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_1.0_pct,0.0676627,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+controlled_timing,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.5_pct,0.0868783,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+controlled_timing,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.3_pct,0.1144481,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+controlled_timing,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.1_pct,0.2191194,s,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+resource_usage,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_host_rss,0.18622970581054688,GiB,recorded,Maximum across three 0.1% replay runs.
+resource_usage,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_device_vram,0.5078125,GiB,recorded,Maximum across three 0.1% replay runs.
+convergence_export,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,iterations_to_0.1_pct,137,iterations,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+convergence_export,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,strategy_export_size,24542958,bytes,recorded,Median of three administrator frozen-binary repetitions; original strategy hashes matched.
+representative_verification,SB003,GPT-6.3 Astra,AI,Codex CLI,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.098812290668,percent,export_recheck,Entrant CPU verifier reproduced in administrator replay.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,fresh_input_tokens,142661,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,cache_read_tokens,30881920,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,cache_write_tokens,0,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,output_tokens,105409,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,total_tokens,31129990,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,api_equivalent_cost,17.710416,USD,estimated,Standard short-context tariffs; not an actual API invoice.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,observed_agent_elapsed_time,3485,s,observed_session_span,Archived launcher start and end timestamps.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,five_hour_quota_start,0,percent,observed_quota_snapshot,Starting allowance fully available.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,five_hour_quota_end,100,percent,observed_quota_snapshot,Session terminated due to usage limit.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,weekly_quota_start,20,percent,observed_quota_snapshot,Operator-observed Codex quota consumption.
+development_usage,,GPT-6.3 Astra,AI,Codex CLI,Max,,weekly_quota_end,36,percent,observed_quota_snapshot,Operator-observed Codex quota consumption.
