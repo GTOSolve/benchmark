@@ -558,3 +558,10 @@ development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,proxy_requests,248,reques
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,proxy_completed,228,requests,recorded,Includes initial smoke test; upstream provider incident.
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,proxy_http_429,19,requests,recorded,Includes initial smoke test; upstream provider incident.
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,proxy_timeout,1,requests,recorded,Includes initial smoke test; upstream provider incident.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,fresh_input_tokens,4065795,tokens,recorded,Aggregated Pi assistant message_end usage.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,cache_read_tokens,88569709,tokens,recorded,Aggregated Pi assistant message_end usage.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,cache_write_tokens,0,tokens,recorded,Aggregated Pi assistant message_end usage.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,output_tokens,397271,tokens,recorded,Aggregated Pi assistant message_end usage.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,reasoning_tokens,267001,tokens,recorded,Aggregated Pi assistant message_end usage. Included in output; not billed twice.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,total_tokens,93032775,tokens,recorded,Aggregated Pi assistant message_end usage.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,api_equivalent_cost,1.113940977,USD,estimated,Historical reference tariffs: input $0.15/M; cache read $0.003/M; output $0.60/M. Not an actual invoice.

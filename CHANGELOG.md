@@ -1,5 +1,13 @@
 # GTOSolve Bench — changelog
 
+## 2026-12-15 — DeepSeek 1214 inference accounting
+
+- Added recorded token consumption for DEEPSEEK-002.
+- Added estimated API-equivalent cost of $1.113940977.
+- Used the same reference tariffs as DEEPSEEK-001.
+- No changes to solver measurements or verification status.
+
+
 ## 2026-12-15 — DeepSeek V4.1 Flash 1214
 
 - Added DEEPSEEK-002 as a provisional public-solver reproduction.

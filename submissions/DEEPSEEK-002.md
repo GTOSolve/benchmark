@@ -73,7 +73,38 @@ was provided during the run.
 | Weekly | 11% | 14% | 3 pp |
 | Monthly | 78% | 80% | 2 pp |
 
-API-equivalent cost remains pending token accounting.
+### Recorded inference usage
+
+| Metric | Tokens |
+|---|---:|
+| Fresh input | 4,065,795 |
+| Cache reads | 88,569,709 |
+| Cache writes | 0 |
+| Output | 397,271 |
+| Reasoning (included in output) | 267,001 |
+| Total | 93,032,775 |
+
+Usage was aggregated from 247 Pi assistant message_end
+records containing usage data. This count is not equivalent
+to successful upstream HTTP requests.
+
+Input cache hit rate: approximately 95.61%.
+
+### API-equivalent development cost
+
+| Category | USD per million tokens | Estimated USD |
+|---|---:|---:|
+| Fresh input | 0.15 | 0.609869250 |
+| Cache reads | 0.003 | 0.265709127 |
+| Output | 0.60 | 0.238362600 |
+| Total | | 1.113940977 |
+
+The estimate uses the same historical reference tariffs
+as DEEPSEEK-001 for comparability. Reasoning tokens are
+included in output and are not charged twice.
+
+This is not an actual API invoice. Subscription and
+hardware costs are excluded.
 
 The checkpoint identifier is provider-attributed. The shared
 API alias does not independently authenticate the served model.

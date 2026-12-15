@@ -31,7 +31,7 @@ BTN vs BB · K♠5♦2♣ · 5 BB pot · 97.5 BB effective stack remaining · 1 
 | GTOpen | Open source | — | — | RTX 5060 Ti | OOM | OOM | OOM | OOM | — | — | — | — | — |
 | DeepSeek V4.1 Flash 1017 | AI | Pi | Max | RTX 5060 Ti | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
 | DeepSeek V4.1 Flash 1017 | AI | Pi | Max | i7 8C | 205.390 | 266.986 | 328.934 | DNF | 10.24 | N/A | 1h 04m | $0.29 | — |
-| DeepSeek V4.1 Flash 1214* | AI | Pi | Max | i7 8C | 117.227 | 161.888 | 206.788 | 462.721 | 5.76 | N/A | 1h 49m | — | 9 |
+| DeepSeek V4.1 Flash 1214* | AI | Pi | Max | i7 8C | 117.227 | 161.888 | 206.788 | 462.721 | 5.76 | N/A | 1h 49m | $1.11 | 9 |
 | TexasSolver | Open source | — | — | i7 4T | 610.807 | 841.170 | 1149.810 | DNF | 13.61 | N/A | — | — | — |
 | TexasSolver | Open source | — | — | i7 8T | OOM | OOM | OOM | OOM | 14.61 | N/A | — | — | — |
 ## SB003 — three-bet pot
@@ -55,7 +55,7 @@ BTN vs BB · A♠K♦7♠ · 20 BB pot · 90 BB effective stack remaining · 1 b
 | GTOpen | Open source | — | — | RTX 5060 Ti | 1.0 | 1.5 | 2.0 | 3.8 | 1.18 | 1.21 | — | — | — |
 | b-inary/postflop-solver | Open source | — | — | i7 8C | 4.132 | 4.719 | 6.491 | 12.423 | 0.22 | N/A | — | — | — |
 | DeepSeek V4.1 Flash 1017 (isolated) | AI | Pi | Max | i7 8C | — | — | — | 21.900 | — | N/A | 1h 04m | $0.29 | — |
-| DeepSeek V4.1 Flash 1214* | AI | Pi | Max | RTX 5060 Ti | 1.000 | 1.500 | 2.000 | 3.800 | 1.18 | 1.21 | 1h 49m | — | 9 |
+| DeepSeek V4.1 Flash 1214* | AI | Pi | Max | RTX 5060 Ti | 1.000 | 1.500 | 2.000 | 3.800 | 1.18 | 1.21 | 1h 49m | $1.11 | 9 |
 | GTOpen | Open source | — | — | i7 8C | 8.4 | 12.4 | 15.1 | 29.6 | 0.58 | N/A | — | — | — |
 | MiniMax M4* | AI | Pi | Max | RTX 5060 Ti | 5.344 | 8.539 | 12.536 | 32.525 | 0.18 | 0.79 | 2h 47m | $4.27 | N/A |
 | TexasSolver | Open source | — | — | i7 8C | 12.573 | 19.393 | 28.551 | 72.131 | 0.58 | N/A | — | — | — |
@@ -107,6 +107,6 @@ Muse Ember 1.1 (META-001) was tested on RTX 5060 Ti using Muse Code 1.4.28 at ma
 
 GPT-6.3 Astra (ASTRA63-001) was tested on RTX 5060 Ti using native Codex CLI 0.177.4 at maximum reasoning effort. The session exhausted its five-hour subscription allowance after 58m 05s, with no additional credits purchased. Estimated API-equivalent development cost was $17.710416 using standard short-context tariffs. The leaderboard reports median solve-only timings from three administrator repetitions at each threshold. All 24 frozen-binary replay tests passed, with strategy SHA-256 hashes matching the original session at every threshold. Export-side CPU best-response rechecks measured 0.099695252272% for SB001 and 0.098812290668% for SB003. Median end-to-end times at 0.1% were 21.297990277s and 0.38272469s respectively. Source recompilation can produce different GPU instructions and performance; the original executable is archived. The agent's final report was interrupted by quota exhaustion. No further agent optimisation was permitted. Results are administrator-reproduced using the entrant's standalone verifier, not independently certified.
 
-DeepSeek V4.1 Flash 1214 (DEEPSEEK-002): provisional solver-reported reproduction of public reference engines. SB001 uses b-inary CPU; SB003 uses GTOpen CUDA. The original CUDA prototype did not converge and was excluded. No algorithmic improvement or independent exact best-response certification is claimed. The agent finished voluntarily after 1h 49m 17s, consuming 9 percentage points of its five-hour allowance. An upstream provider incident affected early development: 19 HTTP 429 responses and one timeout were recorded across 248 proxy requests, including the initial smoke test. Checkpoint identifiers are provider-attributed; the API alias does not independently authenticate the served checkpoint. API-equivalent cost is pending token accounting.
+DeepSeek V4.1 Flash 1214 (DEEPSEEK-002): provisional solver-reported reproduction of public reference engines. SB001 uses b-inary CPU; SB003 uses GTOpen CUDA. The original CUDA prototype did not converge and was excluded. No algorithmic improvement or independent exact best-response certification is claimed. The agent finished voluntarily after 1h 49m 17s, consuming 9 percentage points of its five-hour allowance. An upstream provider incident affected early development: 19 HTTP 429 responses and one timeout were recorded across 248 proxy requests, including the initial smoke test. Checkpoint identifiers are provider-attributed; the API alias does not independently authenticate the served checkpoint. Estimated API-equivalent development cost was $1.113940977, using the same reference tariffs as the 1017 checkpoint: $0.15/M fresh input, $0.003/M cached input and $0.60/M output tokens. Total recorded usage was 93,032,775 tokens. This is an estimate, not an actual API invoice.
 
 [DEEPSEEK-002 submission report](submissions/DEEPSEEK-002.md)
