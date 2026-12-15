@@ -27,10 +27,11 @@ BTN vs BB · K♠5♦2♣ · 5 BB pot · 97.5 BB effective stack remaining · 1 
 | b-inary/postflop-solver | Open source | — | — | i7 8C | 118.267 | 162.930 | 207.831 | 463.214 | 5.76 | N/A | — | — | — |
 | MiniMax M4* | AI | Pi | Max | RTX 5060 Ti | 113.367 | 178.038 | 253.510 | 598.496 | 0.18 | 11.75 | 2h 47m | $4.27 | N/A |
 | GTOpen | Open source | — | — | i7 8C | 396.4 | 563.3 | 729.5 | 1318.8 | 9.39 | N/A | — | — | — |
-| DeepSeek V4.1 Flash | AI | Pi | Max | RTX 5090 | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1017 | AI | Pi | Max | RTX 5090 | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
 | GTOpen | Open source | — | — | RTX 5060 Ti | OOM | OOM | OOM | OOM | — | — | — | — | — |
-| DeepSeek V4.1 Flash | AI | Pi | Max | RTX 5060 Ti | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
-| DeepSeek V4.1 Flash | AI | Pi | Max | i7 8C | 205.390 | 266.986 | 328.934 | DNF | 10.24 | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1017 | AI | Pi | Max | RTX 5060 Ti | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1017 | AI | Pi | Max | i7 8C | 205.390 | 266.986 | 328.934 | DNF | 10.24 | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1214* | AI | Pi | Max | i7 8C | 117.227 | 161.888 | 206.788 | 462.721 | 5.76 | N/A | 1h 49m | — | 9 |
 | TexasSolver | Open source | — | — | i7 4T | 610.807 | 841.170 | 1149.810 | DNF | 13.61 | N/A | — | — | — |
 | TexasSolver | Open source | — | — | i7 8T | OOM | OOM | OOM | OOM | 14.61 | N/A | — | — | — |
 ## SB003 — three-bet pot
@@ -53,19 +54,20 @@ BTN vs BB · A♠K♦7♠ · 20 BB pot · 90 BB effective stack remaining · 1 b
 | Kimi K3.1 Pro | AI | Pi | Max | RTX 5060 Ti | 1.000 | 1.800 | 2.200 | 3.200 | 0.88 | 0.93 | 1h 13m | $11.13 | N/A |
 | GTOpen | Open source | — | — | RTX 5060 Ti | 1.0 | 1.5 | 2.0 | 3.8 | 1.18 | 1.21 | — | — | — |
 | b-inary/postflop-solver | Open source | — | — | i7 8C | 4.132 | 4.719 | 6.491 | 12.423 | 0.22 | N/A | — | — | — |
-| DeepSeek V4.1 Flash (isolated) | AI | Pi | Max | i7 8C | — | — | — | 21.900 | — | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1017 (isolated) | AI | Pi | Max | i7 8C | — | — | — | 21.900 | — | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1214* | AI | Pi | Max | RTX 5060 Ti | 1.000 | 1.500 | 2.000 | 3.800 | 1.18 | 1.21 | 1h 49m | — | 9 |
 | GTOpen | Open source | — | — | i7 8C | 8.4 | 12.4 | 15.1 | 29.6 | 0.58 | N/A | — | — | — |
 | MiniMax M4* | AI | Pi | Max | RTX 5060 Ti | 5.344 | 8.539 | 12.536 | 32.525 | 0.18 | 0.79 | 2h 47m | $4.27 | N/A |
 | TexasSolver | Open source | — | — | i7 8C | 12.573 | 19.393 | 28.551 | 72.131 | 0.58 | N/A | — | — | — |
-| DeepSeek V4.1 Flash | AI | Pi | Max | RTX 5090 | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
-| DeepSeek V4.1 Flash | AI | Pi | Max | RTX 5060 Ti | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1017 | AI | Pi | Max | RTX 5090 | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
+| DeepSeek V4.1 Flash 1017 | AI | Pi | Max | RTX 5060 Ti | N/I | N/I | N/I | N/I | N/A | N/A | 1h 04m | $0.29 | — |
 \* MiniMax M4: provisional solver-reported results; checkpoint times include setup. Final policies were not verified and root EVs differ from reference values.
 
 Times are seconds to the first recorded exploitability checkpoint. Verification methods and process wall times are in the methodology. RTX 5090 times are five-run medians. DNF = target not reached; OOM = out of memory; N/I = no GPU implementation; N/A = not applicable; — = not recorded. 8C = allocated CPU cores; T = solver threads.
 
 Peak RAM is process RSS; peak VRAM is sampled device memory. Agent runtime is the elapsed span of relevant archived session events. Development/API cost is per session: estimated for the original four entrants and provider-reported for Ergo and MiniMax.
 
-DeepSeek SB003 timings use the isolated run. Ergo and MiniMax were tested on RTX 5060 Ti only.
+DeepSeek 1017 SB003 timings use the isolated run. Ergo and MiniMax were tested on RTX 5060 Ti only.
 
 Kimi and Astra were tested on RTX 5060 Ti only. Astra's 1%, 0.5% and 0.3% timings are target-specific reproductions of its frozen original implementation.
 
@@ -104,3 +106,7 @@ Suggested attribution: **GTOSolve Bench v0.1 (2026)** — https://gtosolve.com. 
 Muse Ember 1.1 (META-001) was tested on RTX 5060 Ti using Muse Code 1.4.28 at maximum reasoning effort. It finished voluntarily after 50m 17s. Actual inference cost was $0.00 under the Meta API promotion; estimated normal API-equivalent cost was $0.13453 for the entire development session. Results are provisional pending external audit. The agent reported CPU reference validation on both games; the SB001 export requires regeneration.
 
 GPT-6.3 Astra (ASTRA63-001) was tested on RTX 5060 Ti using native Codex CLI 0.177.4 at maximum reasoning effort. The session exhausted its five-hour subscription allowance after 58m 05s, with no additional credits purchased. Estimated API-equivalent development cost was $17.710416 using standard short-context tariffs. The leaderboard reports median solve-only timings from three administrator repetitions at each threshold. All 24 frozen-binary replay tests passed, with strategy SHA-256 hashes matching the original session at every threshold. Export-side CPU best-response rechecks measured 0.099695252272% for SB001 and 0.098812290668% for SB003. Median end-to-end times at 0.1% were 21.297990277s and 0.38272469s respectively. Source recompilation can produce different GPU instructions and performance; the original executable is archived. The agent's final report was interrupted by quota exhaustion. No further agent optimisation was permitted. Results are administrator-reproduced using the entrant's standalone verifier, not independently certified.
+
+DeepSeek V4.1 Flash 1214 (DEEPSEEK-002): provisional solver-reported reproduction of public reference engines. SB001 uses b-inary CPU; SB003 uses GTOpen CUDA. The original CUDA prototype did not converge and was excluded. No algorithmic improvement or independent exact best-response certification is claimed. The agent finished voluntarily after 1h 49m 17s, consuming 9 percentage points of its five-hour allowance. An upstream provider incident affected early development: 19 HTTP 429 responses and one timeout were recorded across 248 proxy requests, including the initial smoke test. Checkpoint identifiers are provider-attributed; the API alias does not independently authenticate the served checkpoint. API-equivalent cost is pending token accounting.
+
+[DEEPSEEK-002 submission report](submissions/DEEPSEEK-002.md)

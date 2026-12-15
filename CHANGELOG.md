@@ -1,5 +1,15 @@
 # GTOSolve Bench — changelog
 
+## 2026-12-15 — DeepSeek V4.1 Flash 1214
+
+- Added DEEPSEEK-002 as a provisional public-solver reproduction.
+- Distinguished the 1017 and 1214 checkpoints.
+- Recorded CPU/GPU results, provider incident and quota usage.
+- Added a dedicated submission report.
+- Consolidated website notes into an expandable section.
+- Preserved the original benchmark specifications and v0.1 tag.
+
+
 ## 2026-12-13 — GPT-6.3 Astra
 
 - Added ASTRA63-001 on RTX 5060 Ti.

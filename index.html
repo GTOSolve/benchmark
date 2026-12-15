@@ -203,7 +203,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">—</td>
 </tr>
 <tr>
-<td>DeepSeek V4.1 Flash</td>
+<td>DeepSeek V4.1 Flash 1017</td>
 <td>AI</td>
 <td>Pi</td>
 <td>Max</td>
@@ -235,7 +235,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">—</td>
 </tr>
 <tr>
-<td>DeepSeek V4.1 Flash</td>
+<td>DeepSeek V4.1 Flash 1017</td>
 <td>AI</td>
 <td>Pi</td>
 <td>Max</td>
@@ -251,7 +251,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">—</td>
 </tr>
 <tr>
-<td>DeepSeek V4.1 Flash</td>
+<td>DeepSeek V4.1 Flash 1017</td>
 <td>AI</td>
 <td>Pi</td>
 <td>Max</td>
@@ -265,6 +265,22 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
 <td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash 1214*</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>i7 8C</td>
+<td style="text-align:right">117.227</td>
+<td style="text-align:right">161.888</td>
+<td style="text-align:right">206.788</td>
+<td style="text-align:right">462.721</td>
+<td style="text-align:right">5.76</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">1h 49m</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">9</td>
 </tr>
 <tr>
 <td>TexasSolver</td>
@@ -544,7 +560,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">—</td>
 </tr>
 <tr>
-<td>DeepSeek V4.1 Flash (isolated)</td>
+<td>DeepSeek V4.1 Flash 1017 (isolated)</td>
 <td>AI</td>
 <td>Pi</td>
 <td>Max</td>
@@ -558,6 +574,22 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
 <td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash 1214*</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">1.000</td>
+<td style="text-align:right">1.500</td>
+<td style="text-align:right">2.000</td>
+<td style="text-align:right">3.800</td>
+<td style="text-align:right">1.18</td>
+<td style="text-align:right">1.21</td>
+<td style="text-align:right">1h 49m</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">9</td>
 </tr>
 <tr>
 <td>GTOpen</td>
@@ -607,7 +639,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">—</td>
 </tr>
 <tr>
-<td>DeepSeek V4.1 Flash</td>
+<td>DeepSeek V4.1 Flash 1017</td>
 <td>AI</td>
 <td>Pi</td>
 <td>Max</td>
@@ -623,7 +655,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">—</td>
 </tr>
 <tr>
-<td>DeepSeek V4.1 Flash</td>
+<td>DeepSeek V4.1 Flash 1017</td>
 <td>AI</td>
 <td>Pi</td>
 <td>Max</td>
@@ -703,14 +735,18 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">100</td>
 </tr>
 </tbody></table></div>
+<p class="small-note">Times in seconds; lower is better. DNF = target not reached; OOM = out of memory; N/I = no GPU implementation; N/A = not applicable; — = not recorded. * indicates qualified or provisional results; see notes.</p>
+<details style="margin:16px 0 24px"><summary style="cursor:pointer;font-weight:600">Benchmark notes, verification and submission qualifications</summary>
 <p class="small-note">* MiniMax M4: provisional solver-reported results; checkpoint times include setup. Final policies were not verified and root EVs differ from reference values.</p>
 <p class="small-note">Times are seconds to the first recorded exploitability checkpoint. Verification methods and process wall times are in the methodology. RTX 5090 times are five-run medians. DNF = target not reached; OOM = out of memory; N/I = no GPU implementation; N/A = not applicable; — = not recorded. 8C = allocated CPU cores; T = solver threads.</p>
 <p class="small-note">Peak RAM is process RSS; peak VRAM is sampled device memory. Agent runtime is the elapsed span of relevant archived session events. Development/API cost is per session: estimated for the original four entrants and provider-reported for Ergo and MiniMax.</p>
-<p class="small-note">DeepSeek SB003 timings use the isolated run. Ergo and MiniMax were tested on RTX 5060 Ti only.</p>
+<p class="small-note">DeepSeek 1017 SB003 timings use the isolated run. Ergo and MiniMax were tested on RTX 5060 Ti only.</p>
 <p class="small-note">Kimi and Astra were tested on RTX 5060 Ti only. Astra&#x27;s lower-threshold timings are target-specific reproductions of its frozen original implementation. </p>
 <p class="small-note">Kimi reached its API spending limit after approximately $11.13 in session-recorded costs. Astra reached 100% of its five-hour subscription quota. Quota percentages measure provider-reported consumption, not elapsed time. N/A = not applicable; — = not recorded. Astra&#x27;s API-equivalent cost uses standard short-context tariffs, excluding potential long-context surcharges.</p>
 <p class="small-note">Muse Ember 1.1 (META-001) was tested on RTX 5060 Ti using Muse Code 1.4.28 at maximum reasoning effort. It finished voluntarily after 50m 17s. Actual inference cost was $0.00 under the Meta API promotion; estimated normal API-equivalent cost was $0.13453 for the entire development session. Results are provisional pending external audit. The agent reported CPU reference validation on both games; the SB001 export requires regeneration.</p>
 <p class="small-note">GPT-6.3 Astra (ASTRA63-001) was tested on RTX 5060 Ti using native Codex CLI 0.177.4 at maximum reasoning effort. The session exhausted its five-hour subscription allowance after 58m 05s, with no additional credits purchased. Estimated API-equivalent development cost was $17.710416 using standard short-context tariffs. The leaderboard reports median solve-only timings from three administrator repetitions at each threshold. All 24 frozen-binary replay tests passed, with strategy SHA-256 hashes matching the original session at every threshold. Export-side CPU best-response rechecks measured 0.099695252272% for SB001 and 0.098812290668% for SB003. Median end-to-end times at 0.1% were 21.297990277s and 0.38272469s respectively. Source recompilation can produce different GPU instructions and performance; the original executable is archived. The agent&#x27;s final report was interrupted by quota exhaustion. No further agent optimisation was permitted. Results are administrator-reproduced using the entrant&#x27;s standalone verifier, not independently certified.</p>
+<p class="small-note">DeepSeek V4.1 Flash 1214 (DEEPSEEK-002): provisional solver-reported reproduction of public reference engines. SB001 uses b-inary CPU; SB003 uses GTOpen CUDA. The original CUDA prototype did not converge and was excluded. No algorithmic improvement or independent exact best-response certification is claimed. The agent finished voluntarily after 1h 49m 17s, consuming 9 percentage points of its five-hour allowance. An upstream provider incident affected early development: 19 HTTP 429 responses and one timeout were recorded across 248 proxy requests, including the initial smoke test. Checkpoint identifiers are provider-attributed; the API alias does not independently authenticate the served checkpoint. API-equivalent cost is pending token accounting. <a href="https://github.com/GTOSolve/benchmark/blob/main/submissions/DEEPSEEK-002.md">Full submission report</a>.</p>
+</details>
 <h2>External commercial reference (as measured by Lucid)</h2>
 <div class="table-wrap"><table class="benchmark" id="commercial" data-default-sort="4" aria-label="commercial results">
 <thead><tr>
