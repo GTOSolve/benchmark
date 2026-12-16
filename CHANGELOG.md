@@ -1,5 +1,13 @@
 # GTOSolve Bench — changelog
 
+## 2026-12-16 — DeepSeek 1214 Claude Code
+
+- Added DEEPSEEK-003, an original CUDA solver.
+- Reproduced both benchmarks from freshly compiled frozen source.
+- Recorded identical strategy hashes and reproduced CPU BR results.
+- Added session token accounting and $0.94 estimated development cost.
+- Retained DEEPSEEK-002 for direct harness comparison.
+
 ## 2026-12-15 — DeepSeek 1214 inference accounting
 
 - Added recorded token consumption for DEEPSEEK-002.

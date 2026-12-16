@@ -565,3 +565,37 @@ development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,output_tokens,397271,toke
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,reasoning_tokens,267001,tokens,recorded,Aggregated Pi assistant message_end usage. Included in output; not billed twice.
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,total_tokens,93032775,tokens,recorded,Aggregated Pi assistant message_end usage.
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Pi,Max,,api_equivalent_cost,1.113940977,USD,estimated,Historical reference tariffs: input $0.15/M; cache read $0.003/M; output $0.60/M. Not an actual invoice.
+controlled_timing,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_1.0_pct,23.810,s,admin_reproduced,Original official checkpoint timing.
+controlled_timing,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_0.5_pct,32.581,s,admin_reproduced,Original official checkpoint timing.
+controlled_timing,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_0.3_pct,41.365,s,admin_reproduced,Original official checkpoint timing.
+controlled_timing,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_0.1_pct,94.079,s,admin_reproduced,Original official checkpoint timing.
+resource_usage,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,peak_host_rss,0.2964897155761719,GiB,recorded,Entrant official run.
+resource_usage,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,peak_device_vram,14.453125,GiB,recorded,Entrant official run.
+convergence_export,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,iterations_to_0.1_pct,320,iterations,admin_reproduced,Identical iteration count and strategy hash.
+convergence_export,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,solver_reported_exploitability,0.093822,percent,admin_reproduced,GPU solver checkpoint.
+representative_verification,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.093810,percent,admin_reproduced,Entrant-authored CPU scalar BR verifier.
+controlled_timing,SB001,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,admin_replay_time_to_0.1_pct,93.932992,s,admin_reproduced,Fresh rebuild from frozen archive.
+controlled_timing,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_1.0_pct,1.982,s,admin_reproduced,Original official checkpoint timing.
+controlled_timing,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_0.5_pct,2.200,s,admin_reproduced,Original official checkpoint timing.
+controlled_timing,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_0.3_pct,2.638,s,admin_reproduced,Original official checkpoint timing.
+controlled_timing,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,time_to_0.1_pct,4.825,s,admin_reproduced,Original official checkpoint timing.
+resource_usage,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,peak_host_rss,0.2505340576171875,GiB,recorded,Entrant official run.
+resource_usage,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,peak_device_vram,2.375,GiB,recorded,Entrant official run.
+convergence_export,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,iterations_to_0.1_pct,210,iterations,admin_reproduced,Identical iteration count and strategy hash.
+convergence_export,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,solver_reported_exploitability,0.094546,percent,admin_reproduced,GPU solver checkpoint.
+representative_verification,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.094544,percent,admin_reproduced,Entrant-authored CPU scalar BR verifier.
+controlled_timing,SB003,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,RTX 5060 Ti,admin_replay_time_to_0.1_pct,4.818773,s,admin_reproduced,Fresh rebuild from frozen archive.
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,observed_agent_elapsed_time,11978,s,recorded,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,five_hour_quota_start,0,percent,observed_quota_snapshot,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,five_hour_quota_end,9,percent,observed_quota_snapshot,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,weekly_quota_start,14,percent,observed_quota_snapshot,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,weekly_quota_end,18,percent,observed_quota_snapshot,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,monthly_quota_start,80,percent,observed_quota_snapshot,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,monthly_quota_end,81,percent,observed_quota_snapshot,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,proxy_completed,301,requests,recorded,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,fresh_input_tokens,818400,tokens,recorded,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,cache_read_tokens,139083520,tokens,recorded,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,cache_write_tokens,0,tokens,recorded,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,output_tokens,663335,tokens,recorded,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,total_tokens,140565255,tokens,recorded,"Final session result, proxy log or provider quota snapshot."
+development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,api_equivalent_cost,0.93801156,USD,estimated,Same historical reference tariffs as DEEPSEEK-002.
