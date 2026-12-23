@@ -19,6 +19,8 @@ BTN vs BB · K♠5♦2♣ · 5 BB pot · 97.5 BB effective stack remaining · 1 
 | Gemini 4 Neon | AI | Antigravity | High | RTX 5060 Ti | 12.564 | 15.056 | 18.984 | 33.713 | 2.68 | 5.81 | 1h 50m | $15.33 | 53 |
 | GTOpen | Open source | — | — | RTX 5090 | 11.5 | 16.3 | 21.1 | 38.3 | 15.43 | 24.22 | — | — | — |
 | Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5060 Ti | 12.882 | 16.343 | 21.317 | 41.612 | 0.20 | 6.29 | 1h 38m | $22.73 | 63 |
+| Gemini Helium | AI | Antigravity | Extra high | RTX 5060 Ti | 10.442 | 12.469 | 16.450 | 27.862 | 5.42 | 5.40 | 3h 1m | $21.55 | 72 |
+| Claude Opus 5.6 | AI | Claude Code | High | RTX 5060 Ti | 2.923 | 3.696 | 4.705 | 8.110 | 0.41 | 5.65 | 2h 9m | $18.73 | 134 |
 | GPT-6.3 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 7.381 | 9.200 | 11.489 | 20.598 | 0.19 | 10.60 | 0h 58m | $17.71 | 100 |
 | GPT-6.2 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 15.107 | 21.126 | 27.129 | 50.077 | 0.74 | 8.37 | 0h 45m | $6.24 | 100 |
 | Amazon Ergo 1.0 | AI | Pi | Max | RTX 5060 Ti | 35.2 | 49.3 | 63.4 | 112.9 | 4.32 | 14.81 | 2h 21m | $4.25 | N/A |
@@ -46,6 +48,8 @@ BTN vs BB · A♠K♦7♠ · 20 BB pot · 90 BB effective stack remaining · 1 b
 | Gemini 4 Neon | AI | Antigravity | High | RTX 5090 | 0.144 | 0.193 | 0.291 | 0.471 | 0.31 | 0.73 | 1h 50m | $15.33 | 53 |
 | GPT-6.2 Sol | AI | Codex CLI | Extra high | RTX 5060 Ti | 0.221 | 0.220 | 0.288 | 0.556 | 0.28 | 0.51 | 1h 14m | $5.90 | 77 |
 | Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5060 Ti | 0.241 | 0.355 | 0.440 | 0.789 | 0.18 | 0.53 | 1h 38m | $22.73 | 63 |
+| Gemini Helium | AI | Antigravity | Extra high | RTX 5060 Ti | 0.304 | 0.390 | 0.516 | 0.892 | 0.36 | 0.32 | 3h 1m | $21.55 | 72 |
+| Claude Opus 5.6 | AI | Claude Code | High | RTX 5060 Ti | 0.065 | 0.086 | 0.112 | 0.196 | 0.21 | 0.36 | 2h 9m | $18.73 | 134 |
 | GTOpen | Open source | — | — | RTX 5090 | 0.3 | 0.4 | 0.5 | 1.0 | 1.17 | 1.56 | — | — | — |
 | GPT-6.3 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 0.068 | 0.087 | 0.114 | 0.219 | 0.19 | 0.51 | 0h 58m | $17.71 | 100 |
 | GPT-6.2 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 0.344 | 0.472 | 0.574 | 1.037 | 0.48 | 0.66 | 0h 45m | $6.24 | 100 |
@@ -116,3 +120,8 @@ DeepSeek V4.1 Flash 1214 (DEEPSEEK-002): provisional solver-reported reproductio
 DeepSeek V4.1 Flash 1214 (DEEPSEEK-003): original C++17/CUDA solver developed using Claude Code 2.1.348 at Max effort. Both games were reproduced by the administrator after rebuilding from frozen source, with identical strategy hashes. The entrant-authored CPU verifier reproduced exploitability of 0.093810% (SB001) and 0.094544% (SB003). No separately authored administrator BR certification is claimed. Development completed voluntarily after 3h 19m 38s, with 301 completed proxy requests and 9 percentage points of five-hour allowance consumed. Estimated API-equivalent development cost was $0.93801156, using the same reference tariffs as DEEPSEEK-001 and DEEPSEEK-002. The final session reported 140,565,255 total tokens. This is an estimate, not an actual invoice. Checkpoint identity is provider-attributed.
 
 [DEEPSEEK-003 submission report](submissions/DEEPSEEK-003.md)
+
+## December 2026 verification notes
+
+- [OPUS56-001](submissions/OPUS56-001.md) — Window 1 only. Recorded five-hour consumption was 67% during the Anthropic 2x holiday promotion, equivalent to approximately 134% of standard quota.
+- [HELIUM-001](submissions/HELIUM-001.md) — Administrator replay reproduced all eight checkpoint medians within 0.37%. Estimated API cost assumes reported output includes thinking tokens.

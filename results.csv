@@ -599,3 +599,23 @@ development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,cache_write_toke
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,output_tokens,663335,tokens,recorded,"Final session result, proxy log or provider quota snapshot."
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,total_tokens,140565255,tokens,recorded,"Final session result, proxy log or provider quota snapshot."
 development_usage,,DeepSeek V4.1 Flash 1214,AI,Claude Code,Max,,api_equivalent_cost,0.93801156,USD,estimated,Same historical reference tariffs as DEEPSEEK-002.
+controlled_timing,SB001,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_1.0_pct,2.9228,s,recorded,Median solve checkpoint. See OPUS56-001
+controlled_timing,SB001,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_0.5_pct,3.6957,s,recorded,Median solve checkpoint. See OPUS56-001
+controlled_timing,SB001,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_0.3_pct,4.7048,s,recorded,Median solve checkpoint. See OPUS56-001
+controlled_timing,SB001,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_0.1_pct,8.1101,s,recorded,Median solve checkpoint. See OPUS56-001
+representative_verification,SB001,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,exploitability_pct_of_pot,0.098562,percent,export_recheck,Administrator replay of entrant verifier. See OPUS56-001
+controlled_timing,SB003,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_1.0_pct,0.0649,s,recorded,Median solve checkpoint. See OPUS56-001
+controlled_timing,SB003,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_0.5_pct,0.0859,s,recorded,Median solve checkpoint. See OPUS56-001
+controlled_timing,SB003,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_0.3_pct,0.1123,s,recorded,Median solve checkpoint. See OPUS56-001
+controlled_timing,SB003,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,time_to_0.1_pct,0.1961,s,recorded,Median solve checkpoint. See OPUS56-001
+representative_verification,SB003,Claude Opus 5.6,AI,Claude Code,High,RTX 5060 Ti,exploitability_pct_of_pot,0.099197,percent,export_recheck,Administrator replay of entrant verifier. See OPUS56-001
+controlled_timing,SB001,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_1.0_pct,10.4424,s,recorded,Median solve checkpoint. See HELIUM-001
+controlled_timing,SB001,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_0.5_pct,12.4688,s,recorded,Median solve checkpoint. See HELIUM-001
+controlled_timing,SB001,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_0.3_pct,16.4495,s,recorded,Median solve checkpoint. See HELIUM-001
+controlled_timing,SB001,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_0.1_pct,27.8619,s,recorded,Median solve checkpoint. See HELIUM-001
+representative_verification,SB001,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,exploitability_pct_of_pot,0.096504,percent,export_recheck,Administrator replay of entrant verifier. See HELIUM-001
+controlled_timing,SB003,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_1.0_pct,0.3037,s,recorded,Median solve checkpoint. See HELIUM-001
+controlled_timing,SB003,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_0.5_pct,0.3895,s,recorded,Median solve checkpoint. See HELIUM-001
+controlled_timing,SB003,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_0.3_pct,0.5165,s,recorded,Median solve checkpoint. See HELIUM-001
+controlled_timing,SB003,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,time_to_0.1_pct,0.8916,s,recorded,Median solve checkpoint. See HELIUM-001
+representative_verification,SB003,Gemini Helium,AI,Antigravity,Extra high,RTX 5060 Ti,exploitability_pct_of_pot,0.099028,percent,export_recheck,Administrator replay of entrant verifier. See HELIUM-001

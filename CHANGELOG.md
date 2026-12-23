@@ -1,5 +1,12 @@
 # GTOSolve Bench — changelog
 
+## 2026-12-23 — Claude Opus 5.6 and Gemini Helium
+
+- Added OPUS56-001 Window 1 results for SB001 and SB003.
+- Added HELIUM-001 results for SB001 and SB003.
+- Recorded administrator replay and clean rebuild evidence.
+- Documented promotional quota normalisation and cost estimates.
+
 ## 2026-12-16 — DeepSeek 1214 Claude Code
 
 - Added DEEPSEEK-003, an original CUDA solver.
